@@ -1,6 +1,6 @@
 # PCREsearch NG
 
-![config](2026-12-09 22_53_28-PCREsearchConfig64.png)
+![config](2026-12-09%2022_53_28-PCREsearchConfig64.png)
 
 Current project version: **1.2.2**. All project-built Windows EXEs and DLLs
 (including the WDX files) contain file and product version `1.2.2` in their
